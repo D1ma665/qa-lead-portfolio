@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 210" width="720" height="210" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <rect width="720" height="210" fill="#f7f9fc"/>
+  <text x="24" y="34" font-size="17" font-weight="600" fill="#1b2733">Релизный цикл: сборка → тестовый → препрод → прод</text>
+  <g>
+    <rect x="24" y="58" width="150" height="86" rx="10" fill="#fdf6e3" stroke="#c9a227" stroke-dasharray="5 3"/>
+    <text x="38" y="80" font-size="11" fill="#8a6d12" letter-spacing="1">ВТОРНИК · ВРАТА</text>
+    <text x="38" y="100" font-size="14" font-weight="600" fill="#1b2733">Сборка (CI)</text>
+    <text x="38" y="118" font-size="11" fill="#3d4c5c">FE, BE, Admin-панель</text>
+    <text x="38" y="134" font-size="11" fill="#3d4c5c">smoke, контур живой</text>
+  </g>
+  <g>
+    <rect x="194" y="58" width="150" height="86" rx="10" fill="#eef3fb" stroke="#8aa5cf"/>
+    <text x="208" y="80" font-size="11" fill="#4a6a99" letter-spacing="1">СРЕДА</text>
+    <text x="208" y="100" font-size="14" font-weight="600" fill="#1b2733">Тестовый</text>
+    <text x="208" y="118" font-size="11" fill="#3d4c5c">фичи, регресс,</text>
+    <text x="208" y="134" font-size="11" fill="#3d4c5c">инциденты, UI-АТ</text>
+  </g>
+  <g>
+    <rect x="364" y="58" width="150" height="86" rx="10" fill="#eef3fb" stroke="#8aa5cf"/>
+    <text x="378" y="80" font-size="11" fill="#4a6a99" letter-spacing="1">ЧЕТВЕРГ · 14:00</text>
+    <text x="378" y="100" font-size="14" font-weight="600" fill="#1b2733">Препрод</text>
+    <text x="378" y="118" font-size="11" fill="#3d4c5c">сквозные, приёмка,</text>
+    <text x="378" y="134" font-size="11" fill="#3d4c5c">CRM, АБС, go/no-go</text>
+  </g>
+  <g>
+    <rect x="534" y="58" width="150" height="86" rx="10" fill="#eaf6ee" stroke="#7fb491"/>
+    <text x="548" y="80" font-size="11" fill="#3f7a54" letter-spacing="1">ПЯТНИЦА</text>
+    <text x="548" y="100" font-size="14" font-weight="600" fill="#1b2733">Прод</text>
+    <text x="548" y="118" font-size="11" fill="#3d4c5c">публикация,</text>
+    <text x="548" y="134" font-size="11" fill="#3d4c5c">уведомление канала</text>
+  </g>
+  <g stroke="#9fb0c4" stroke-width="2" fill="none">
+    <path d="M174 101 L194 101"/><path d="M344 101 L364 101"/><path d="M514 101 L534 101"/>
+  </g>
+  <g fill="#9fb0c4">
+    <path d="M194 101 l-7 -4 v8 z"/><path d="M364 101 l-7 -4 v8 z"/><path d="M534 101 l-7 -4 v8 z"/>
+  </g>
+  <text x="24" y="184" font-size="11.5" fill="#5a6b7d">Не готово в четверг — релиз уезжает в следующее окно. Догоняющего релиза в пятницу не бывает.</text>
+</svg>
